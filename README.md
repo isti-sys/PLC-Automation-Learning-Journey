@@ -18,11 +18,11 @@ I am an Robotics Engineering student at Politeknik Negeri Batam, Indonesia, with
 | No | Module | Topics Covered |
 | :--- | :--- | :--- |
 | 01 | [Electrical Fundamentals](01-dasar-kelistrikan/) | Voltage, Current, Resistance, 24V DC Power Supply, Panel Wiring |
-| 02 | [Sensors & Actuators](02-sensor-aktuator/) | Proximity Sensor, Photoelectric Sensor, Push Button, Solenoid Valve, Motor |
-| 03 | [Ladder Logic: AND, OR & Latching](03-ladder-and-or-latching/) | Series & Parallel Logic, Interlock, Start-Stop Circuit, Tinkercad Simulation |
-| 04 | [Timer & Counter](04-timer-counter/) | TON Timer, CTU Counter, Production Counting |
-| 05 | [HMI & Communication](05-hmi-komunikasi/) | HMI Operation, PLC-HMI Communication, Ethernet / LAN |
-| 06 | [Troubleshooting](06-troubleshooting/) | Online Monitoring, Signal Tracing, Root Cause Analysis |
+| 02 | [Sensors & Actuators](%23%2002%20-%20Sensors%20%26%20Actuators) | Proximity Sensor, Photoelectric Sensor, Push Button, Solenoid Valve, Motor |
+| 03 | [Ladder Logic: AND, OR & Latching](03%20-%20Ladder%20Logic%20AND%2C%20OR%20%26%20Latching) | Series & Parallel Logic, Interlock, Start-Stop Circuit, Tinkercad Simulation |
+| 04 | [Timer & Counter](04%20-%20Timer%20%26%20Counter) | TON Timer, CTU Counter, Production Counting |
+| 05 | [HMI & Communication](05%20-%20HMI%20%26%20Communication) | HMI Operation, PLC-HMI Communication, Ethernet / LAN |
+| 06 | [Troubleshooting](06%20-%20Troubleshooting) | Online Monitoring, Signal Tracing, Root Cause Analysis |
 
 ## Tools & Simulation Software
 
