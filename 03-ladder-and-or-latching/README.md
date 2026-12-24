@@ -19,17 +19,17 @@ Press Stop to turn it off.
 ## Hands-On Project: Tinkercad Simulation
 
 ### Project 1: Push Button -> LED
-![Push Button LED](images/01-pushbutton-led-on.png)
+![Push Button LED](images/01-pushbutton-led.png)
 Press the button, LED turns on. Release it, LED turns off.
 
 ### Project 2: AND / Interlock
-![AND Off](images/02-and-interlock-off.png)
-Slide Switch OFF, Push Button pressed, LED stays OFF. This is a safety interlock.
+![AND Interlock](images/02-and-interlock.png)
+The Push Button and Slide Switch are wired in series. Both must be ON for the LED to turn on. If one is OFF, the LED stays OFF. This is a safety interlock.
 
-![AND On](images/03-and-interlock-on.png)
-Slide Switch ON, Push Button pressed, LED turns ON.
 Lesson learned: A Slide Switch has 3 pins. The middle pin must be used. Wrong terminal = signal is disconnected.
 
 ### Project 3: OR / Parallel
-![OR Parallel](images/04-or-parallel.png)
-Press Push Button only, LED turns ON. Turn on Slide Switch only, LED also turns ON.
+![OR Parallel](images/03-or-parallel.png)
+The Push Button and Slide Switch are wired in parallel. Press the Push Button only, LED turns ON. Turn on the Slide Switch only, LED also turns ON.
+
+> Video simulation showing the ON/OFF operation will be added here.
